@@ -11,12 +11,13 @@
 - 📄 My resume is available [here](https://harishwaran18.github.io/Portfolio/Harishwaran_B_Resume_Single_Page.pdf)
 - 🏆 **Smart India Hackathon 2025 & 2026** team leader, and co-inventor of the **FIRE-CV** patent (applied)
 - 💬 Ask me about **Embedded Systems, STM32, ROS 2, CAN bus and LiDAR perception**
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/harishwaran-baskaran-b5364a252)
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/harishwaran-baskaran-b5364a252) or **harishwaran1826@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/harishwaran-baskaran-b5364a252" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="harishwaran-baskaran" height="30" width="40" /></a>
 <a href="https://harishwaran18.github.io/Portfolio/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/portfolio.svg" alt="portfolio" height="30" width="40" /></a>
+<a href="mailto:harishwaran1826@gmail.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="gmail" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
