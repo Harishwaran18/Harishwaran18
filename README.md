@@ -18,6 +18,10 @@
 - 💬 Ask me about **Embedded Systems, STM32, ROS 2, CAN bus and LiDAR perception**
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/harishwaran-baskaran-b5364a252), [Instagram](https://www.instagram.com/harishwaran1826/) or **harishwaran1826@gmail.com**
 
+<p align="center">
+  <img src="./fleet-desk.jpg" alt="Harishwaran — fleet desk, building autonomous systems" width="70%" />
+</p>
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/harishwaran-baskaran-b5364a252" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="harishwaran-baskaran" height="30" width="40" /></a>
