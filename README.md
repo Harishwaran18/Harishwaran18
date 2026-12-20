@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./fleet-desk.jpg" alt="Harishwaran — building autonomous systems" width="100%" />
+  <img src="./hero.jpg" alt="Hello World — Harishwaran, building autonomous systems" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Harishwaran</h1>
