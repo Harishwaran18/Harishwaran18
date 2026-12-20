@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./fleet-desk.jpg" alt="Harishwaran — building autonomous systems" width="100%" />
+</p>
+
 <h1 align="center">Hi 👋, I'm Harishwaran</h1>
 
 <h3 align="center">A passionate Embedded Systems & Automotive Software developer from India</h3>
@@ -9,6 +13,7 @@
 - 🌱 I'm currently learning **ADAS, Robotics and Automotive Software**
 - 👨‍💻 All of my projects are available at [harishwaran18.github.io/Portfolio](https://harishwaran18.github.io/Portfolio/)
 - 📄 My resume is available [here](https://harishwaran18.github.io/Portfolio/Harishwaran_B_Resume_Single_Page.pdf)
+- 🟢 Official member of the **NVIDIA Developer Program** (incl. 6G Developer Program)
 - 🏆 **Smart India Hackathon 2025 & 2026** team leader, and co-inventor of the **FIRE-CV** patent (applied)
 - 💬 Ask me about **Embedded Systems, STM32, ROS 2, CAN bus and LiDAR perception**
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/harishwaran-baskaran-b5364a252) or **harishwaran1826@gmail.com**
