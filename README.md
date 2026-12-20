@@ -44,8 +44,16 @@
 <h3 align="left">Featured Projects:</h3>
 
 - 🚗 [Autonomous Emergency Braking Stack](https://github.com/Harishwaran18/Final-Year-Project) — ROS 2 / C++17 LiDAR perception, EKF tracking and CAN brake commands at 50 Hz
-- 🗺️ [Adaptive 2.5D LiDAR Mapping](https://github.com/Harishwaran18/Fovea-Lidar) — variable-resolution mapping with depth-aware segmentation
-- 🩺 [Skincare AI](https://github.com/Harishwaran18/Skin-Diseases-Classification) — multi-agent skin screening with doctor-ready PDF reports
-- 🌾 [AI Crop Monitoring](https://github.com/Harishwaran18/AI-Crop-Monitoring) — Smart India Hackathon 2025
-- 🔌 [Unichip](https://github.com/Harishwaran18/Unichip) — verification-first VLSI / PCB / CAD engineering
-- 📡 [Blockwatch](https://github.com/Harishwaran18/Blockwatch) — 28 GHz mmWave blockage prediction
+- 🎛️ [Intelligent Adaptive Cruise Control](https://github.com/Harishwaran18/Intelligent-Adaptive-Cruise-Control-Using-Model-Predictive-Control) — constrained MPC in MATLAB/Simulink, ported to C++ for real-time evaluation
+- 🗺️ [Adaptive 2.5D LiDAR Mapping](https://github.com/Harishwaran18/Fovea-Lidar) — variable-resolution mapping for dynamic environments (SIH 2026, SIH26053)
+- 🏎️ [PIA Autonomous Driving](https://github.com/Harishwaran18/Pia-Automonous-Driving) — PyTorch sim-to-real autonomous racing with MPPI planning
+- 🛡️ [TrustLayer](https://github.com/Harishwaran18/Trustlayer) — real-time per-pixel out-of-distribution detection for computer-vision pipelines
+- 📡 [Blockwatch](https://github.com/Harishwaran18/Blockwatch) — proactive 28 GHz mmWave blockage prediction and beam-failure avoidance
+- 📶 [CSI-Codec](https://github.com/Harishwaran18/CSI-Codec) — neural CSI-feedback compression for 5G NR massive MIMO
+- 🤖 [NLP for Robotics](https://github.com/Harishwaran18/NLP-for-Robotics) — fully offline voice-controlled robot (Vosk + Arduino), CARE Open House Expo
+- 🔌 [Unichip](https://github.com/Harishwaran18/Unichip) — verification-first VLSI / PCB / 3D CAD engineering
+- 🩺 [SkinCare AI](https://github.com/Harishwaran18/Skin-Diseases-Classification) — AI skin-health screening with doctor-ready PDF reports
+- 🌾 [AI Crop Monitoring](https://github.com/Harishwaran18/AI-Crop-Monitoring) — multispectral crop, soil and pest-risk monitoring (SIH 2025)
+- 🧠 [Agentic OS](https://github.com/Harishwaran18/Agentic-OS) — cross-platform agentic execution runtime
+
+👉 More projects — TamilGPT, AroundU, BillSense, Brain Diseases Classification and more — on my [portfolio](https://harishwaran18.github.io/Portfolio/#projects).
