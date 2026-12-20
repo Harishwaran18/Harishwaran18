@@ -16,13 +16,14 @@
 - 🟢 Official member of the **NVIDIA Developer Program** (incl. 6G Developer Program)
 - 🏆 **Smart India Hackathon 2025 & 2026** team leader, and co-inventor of the **FIRE-CV** patent (applied)
 - 💬 Ask me about **Embedded Systems, STM32, ROS 2, CAN bus and LiDAR perception**
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/harishwaran-baskaran-b5364a252) or **harishwaran1826@gmail.com**
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/harishwaran-baskaran-b5364a252), [Instagram](https://www.instagram.com/harishwaran1826/) or **harishwaran1826@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/harishwaran-baskaran-b5364a252" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="harishwaran-baskaran" height="30" width="40" /></a>
 <a href="https://harishwaran18.github.io/Portfolio/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/portfolio.svg" alt="portfolio" height="30" width="40" /></a>
 <a href="https://x.com/Harishwaran1826" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Harishwaran1826" height="30" width="40" /></a>
+<a href="https://www.instagram.com/harishwaran1826/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="harishwaran1826" height="30" width="40" /></a>
 <a href="mailto:harishwaran1826@gmail.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="gmail" height="30" width="40" /></a>
 </p>
 
